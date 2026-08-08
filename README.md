@@ -44,6 +44,7 @@ Notable exceptions from _MIT_ or _MIT OR Apache 2.0_ licensing in dependencies a
 See [NOTICE.md](NOTICE.md) for license details of individual crates,
 and links to their project webpages.
 
+Sample line for diff
 ## Trademarks
 
 This project may contain trademarks or logos for projects, products, or services.
